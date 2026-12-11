@@ -1,0 +1,12 @@
+﻿addım,əvvəl_sətir,sonra_sətir,təsir_edən_sətir,səbəb
+customers: duplicates,2137,2117,20,Duplicate customer_id
+customers: city,2117,2117,1268,Canonical city names
+customers: phone,2117,2117,2117,International digits
+customers: email,2117,2117,91,Missing email retained; no fabricated contact
+orders: duplicates,61515,61117,398,Duplicate order_id
+orders: missing amount,61117,60926,191,Unknown sale value
+orders: negative amount,60926,60605,321,Negative sales invalid under assumed policy
+orders: date,60605,60506,99,Outside 2026 or invalid date
+orders: status,60506,60506,15085,Canonical status
+orders: outliers,60506,60506,3711,IQR upper=113.59; retained
+join: orphan orders,60506,59668,838,Customer not found; excluded from city analytics

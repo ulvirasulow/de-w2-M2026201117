@@ -1,0 +1,6 @@
+{
+  "pandas_seconds": 0.22457009996287525,
+  "polars_seconds": 0.04479746664098153,
+  "speedup": 5.013008922192811,
+  "equal": true
+}
